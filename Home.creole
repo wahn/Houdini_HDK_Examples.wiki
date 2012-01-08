@@ -83,3 +83,7 @@ cd sop/
 cp $HT/samples/SOP/SOP_hdk_star.png .
 cp $HT/samples/SOP/hdk_star.txt .
 }}}
+
+After that you should get the following **help page** if you click on the **Click For Help** button of the new SOP.
+
+{{http://www.janwalter.com/Houdini/HDK/img/SOP_Star_help.png|Help page for the SOP_Star}}
