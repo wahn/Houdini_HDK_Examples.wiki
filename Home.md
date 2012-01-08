@@ -1,1 +1,0 @@
-Welcome to the Houdini_HDK_Examples wiki!
