@@ -87,3 +87,23 @@ cp $HT/samples/SOP/hdk_star.txt .
 After that you should get the following **help page** if you click on the **Click For Help** button of the new SOP.
 
 {{http://www.janwalter.com/Houdini/HDK/img/SOP_Star_help.png|Help page for the SOP_Star}}
+
+If you produce your own Houdini plug-ins, please use the environment variable **SESI_TAGINFO** to tag you shared libraries. This info can be queried with the **sesitag** program:
+
+{{{
+cd $Houdini_HDK_Examples/SOP/
+setenv SESI_TAGINFO "Produced by: Side Effects Software"
+hcustom -e SOP_Star.C
+cd ~/Library/Preferences/houdini/11.1/dso/
+sesitag SOP_Star.dylib
+}}}
+
+This should produce an output like this (obviously it will be your user name and compilation date/time):
+
+{{{
+SOP_Star.dylib:
+    Version:  11.0
+Compiled on:  Sun Jan  8 22:25:55 2012
+         by:  wahn
+Produced by: Side Effects Software
+}}}
