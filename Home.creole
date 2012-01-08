@@ -4,10 +4,48 @@ To get started with the **Houdini HDK** I recommend reading the official documen
 
 On **OS X** at least it's not obvious where the **Houdini installer** put the files you need to get started. One way of finding out about this is to open a **Houdini Terminal** like this:
 
-{{http://www.janwalter.com/Houdini/HDK/img/Open_Houdini_Terminal_on_OSX.png|open a Houdini Terminal on OS X}}
+{{http://www.janwalter.com/Houdini/HDK/img/Open_Houdini_Terminal_on_OSX.png|open a Houdini Terminal on OS X.}}
 
 This should setup your environment so you can find e.g. **hcustom** and the Houdini environment variables (starting with **H**) should be there. For example the **Houdini Toolkit** is accessible by **$HT** and the first example could be found by typing the following into the **Houdini Terminal**:
 
 {{{
 cd $HT/samples/standalone
 }}}
+
+=== Standalone ===
+
+In the following we assume that you have downloaded the source code of this repository and set an environment variable called **Houdini_HDK_Examples** to point to that location, e.g. with:
+
+{{{
+setenv Houdini_HDK_Examples ~/git/github/Houdini_HDK_Examples
+}}}
+
+==== geoisosurface ====
+
+Goto the proper location:
+
+{{{
+cd $Houdini_HDK_Examples/standalone/
+}}}
+
+Compile the source code to a standalone application (using the **-s** option of **hcustom**):
+
+{{{
+hcustom -s geoisosurface.C
+}}}
+
+Run the resulting executable:
+
+{{{
+./geoisosurface
+}}}
+
+Display the resulting **BGEO** file
+
+{{{
+gplay sphere.bgeo
+}}}
+
+{{http://www.janwalter.com/Houdini/HDK/img/geoisosurface_in_gplay.png|Display the sphere.bgeo file with gplay.}}
+
+=== SOP ===
