@@ -28,7 +28,7 @@ Goto the proper location:
 cd $Houdini_HDK_Examples/standalone/
 }}}
 
-Compile the source code to a standalone application (using the **-s** option of **hcustom**):
+Compile the source code to a **standalone application** (using the **-s** option of **hcustom**):
 
 {{{
 hcustom -s geoisosurface.C
@@ -46,6 +46,24 @@ Display the resulting **BGEO** file
 gplay sphere.bgeo
 }}}
 
-{{http://www.janwalter.com/Houdini/HDK/img/geoisosurface_in_gplay.png|Display the sphere.bgeo file with gplay.}}
+{{http://www.janwalter.com/Houdini/HDK/img/geoisosurface_in_gplay.png|Display the sphere.bgeo file with gplay}}
 
 === SOP ===
+
+==== SOP_Star ====
+
+Goto the proper location:
+
+{{{
+cd $Houdini_HDK_Examples/SOP/
+}}}
+
+Compile the source code to a **shared library** (using the **-e** option of **hcustom** to actually see where the resulting .so/.dylib/.dll will go):
+
+{{{
+hcustom -e SOP_Star.C
+}}}
+
+Start **Houdini**, create a **Geometry** node, and replace the standard **File SOP** by the newly created **Star SOP** (use the **TAB Menu** and just type **Star** to find it):
+
+{{http://www.janwalter.com/Houdini/HDK/img/SOP_Star_in_Houdini.png|Using the SOP_Star within Houdini}}
