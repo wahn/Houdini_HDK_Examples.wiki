@@ -72,6 +72,60 @@ Start **Houdini**, create a **Geometry** node, and make the standard **File SOP*
 
 {{http://www.janwalter.com/Houdini/HDK/img/gengeovolume_in_Houdini.png|Loading the 16x16x16 voxel field into Houdini}}
 
+==== i3dsphere ====
+
+Goto the proper location:
+
+{{{
+cd $Houdini_HDK_Examples/standalone/
+}}}
+
+Compile the source code to a **standalone application** (using the **-s** option of **hcustom**):
+
+{{{
+hcustom -s i3dsphere.C
+}}}
+
+Run the resulting executable:
+
+{{{
+./i3dsphere
+}}}
+
+This will create a sphere.i3d file. But how can we visualize it? Let's first try to find out what it contains. The following command can be used to print some information about the file:
+
+{{{
+i3dinfo sphere.i3d
+}}}
+
+The resulting output should read like this:
+
+{{{
+Center:		0 0 0
+Size:		2 2 2
+Tiled Block File: sphere.i3d
+11 user channels
+  i3d:bounds      Res[2]	Vector Size: 3 Storage: real32
+  color           Res[10 10 10]	Vector Size: 3 Storage: real32
+  color-1         Res[5 5 5]	Vector Size: 3 Storage: real32
+  color-2         Res[3 3 3]	Vector Size: 3 Storage: real32
+  color-3         Res[2 2 2]	Vector Size: 3 Storage: real32
+  color-4         Res[1 1 1]	Vector Size: 3 Storage: real32
+  density         Res[10 10 10]	Vector Size: 1 Storage: real32
+  density-1       Res[5 5 5]	Vector Size: 1 Storage: real32
+  density-2       Res[3 3 3]	Vector Size: 1 Storage: real32
+  density-3       Res[2 2 2]	Vector Size: 1 Storage: real32
+  density-4       Res[1 1 1]	Vector Size: 1 Storage: real32
+}}}
+
+So basically it's kind of a 10x10x10 voxel field with color and density values. To visualize it we have to options in Houdini. Start **Houdini**, create a **Geometry** node, and replace the standard **File SOP** by an **IsoSurface SOP** which can be used to load the **sphere.i3d** you just created:
+
+{{http://www.janwalter.com/Houdini/HDK/img/i3dsphere_in_Houdini.png|Loading the 3D Texture into Houdini}}
+
+But this shows basically only the border between density values of one within the sphere and density values of zero outside. To render the 3D Texture we can de-activate the geometry we just created and replace it by an **Atmosphere object**. Create a camera and some lights and in the **SHOP** section create a **3D Texture Fog** node, which can be referenced within the material section of the **Atmosphere object**:
+
+{{http://www.janwalter.com/Houdini/HDK/img/i3dsphere_in_Houdini2.png|Rendering the 3D Texture into Houdini}}
+
 === SOP ===
 
 ==== SOP_Star ====
