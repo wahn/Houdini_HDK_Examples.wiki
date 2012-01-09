@@ -118,7 +118,7 @@ Tiled Block File: sphere.i3d
   density-4       Res[1 1 1]	Vector Size: 1 Storage: real32
 }}}
 
-So basically it's kind of a 10x10x10 voxel field with color and density values. To visualize it we have to options in Houdini. Start **Houdini**, create a **Geometry** node, and replace the standard **File SOP** by an **IsoSurface SOP** which can be used to load the **sphere.i3d** you just created:
+So basically it's kind of a 10x10x10 voxel field with color and density values. To visualize it we have two options in Houdini. Start **Houdini**, create a **Geometry** node, and replace the standard **File SOP** by an **IsoSurface SOP** which can be used to load the **sphere.i3d** file you just created:
 
 {{http://www.janwalter.com/Houdini/HDK/img/i3dsphere_in_Houdini.png|Loading the 3D Texture into Houdini}}
 
