@@ -164,6 +164,7 @@ cp $HT/samples/SOP/hdk_star.txt .
 
 After that you should get the following **help page** if you click on the **Click For Help** button of the new SOP.
 
+{{http://www.janwalter.com/Houdini/HDK/img/SOP_Star_help.png|Help page the SOP_Star}}
 
 If you produce your own Houdini plug-ins, please use the environment variable **SESI_TAGINFO** to tag you shared libraries. This info can be queried with the **sesitag** program:
 
