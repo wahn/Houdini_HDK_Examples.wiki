@@ -1,5 +1,3 @@
-== The Houdini_HDK_Examples Wiki ==
-
 To get started with the **Houdini HDK** I recommend reading the official documentation here: [[http://www.sidefx.com/docs/hdk11.0/hdk_intro_gettingstarted.html]]
 
 On **OS X** at least it's not obvious where the **Houdini installer** put the files you need to get started. One way of finding out about this is to open a **Houdini Terminal** like this:
@@ -12,7 +10,7 @@ This should setup your environment so you can find e.g. **hcustom** and the Houd
 cd $HT/samples/standalone
 }}}
 
-=== Standalone ===
+== Standalone ==
 
 In the following we assume that you have downloaded the source code of this repository and set an environment variable called **Houdini_HDK_Examples** to point to that location, e.g. with:
 
@@ -20,7 +18,7 @@ In the following we assume that you have downloaded the source code of this repo
 setenv Houdini_HDK_Examples ~/git/github/Houdini_HDK_Examples
 }}}
 
-==== geoisosurface ====
+=== geoisosurface ===
 
 Goto the proper location:
 
@@ -48,7 +46,7 @@ gplay sphere.bgeo
 
 {{http://www.janwalter.com/Houdini/HDK/img/geoisosurface_in_gplay.png|Display the sphere.bgeo file with gplay}}
 
-==== gengeovolume ====
+=== gengeovolume ===
 
 Goto the proper location:
 
@@ -72,7 +70,7 @@ Start **Houdini**, create a **Geometry** node, and make the standard **File SOP*
 
 {{http://www.janwalter.com/Houdini/HDK/img/gengeovolume_in_Houdini.png|Loading the 16x16x16 voxel field into Houdini}}
 
-==== i3dsphere ====
+=== i3dsphere ===
 
 Goto the proper location:
 
@@ -126,9 +124,9 @@ But this shows basically only the border between density values of one within th
 
 {{http://www.janwalter.com/Houdini/HDK/img/i3dsphere_in_Houdini2.png|Rendering the 3D Texture into Houdini}}
 
-=== SOP ===
+== SOP ==
 
-==== SOP_Star ====
+=== SOP_Star ===
 
 Goto the proper location:
 
