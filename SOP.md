@@ -19,3 +19,9 @@ To actually see an icon on the **Star SOP** and get a help entry about the opera
 After that you should get the following **help page** if you click on the **Click For Help** button of the new SOP.
 
 ![Help page for the SOP_Star](http://www.janwalter.com/Houdini/HDK/img/SOP_Star_help.png)
+
+If you produce your own Houdini plug-ins, please use the environment variable **SESI_TAGINFO** to tag you shared libraries. This info can be queried with the **sesitag** program:
+
+![Tag you plug-ins for Houdini](http://www.janwalter.com/Houdini/HDK/img/SOP_Star_sesitag.png)
+
+Obviously it will be your **user name** and compilation **date/time**.
