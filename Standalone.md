@@ -8,4 +8,30 @@ Goto the proper location:
 
 `cd $Houdini_HDK_Examples/standalone/`
 
+Compile the source code to a **standalone application** (using the **-s** option of **hcustom**):
+
+`hcustom -s geoisosurface.C`
+
+Run the resulting executable:
+
+`./geoisosurface`
+
+Display the resulting **BGEO** file:
+
+`gplay sphere.bgeo`
+
+![Display the sphere.bgeo file with gplay](http://www.janwalter.com/Houdini/HDK/img/geoisosurface_in_gplay.png)
+
 # gengeovolume
+
+Goto the proper location:
+
+`cd $Houdini_HDK_Examples/standalone/`
+
+Compile the source code to a **standalone application** (using the **-s** option of **hcustom**):
+
+`hcustom -s gengeovolume.C`
+
+Run the resulting executable:
+
+`./gengeovolume > volume.bgeo`
