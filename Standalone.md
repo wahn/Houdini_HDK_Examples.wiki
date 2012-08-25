@@ -68,4 +68,4 @@ So basically it's kind of a 10x10x10 voxel field with color and density values. 
 
 But this shows basically only the border between density values of one within the sphere and density values of zero outside. To render the 3D Texture we can de-activate the geometry we just created and replace it by an **Atmosphere object**. Create a camera and some lights and in the **SHOP** section create a **3D Texture Fog** node, which can be referenced within the material section of the **Atmosphere object**:
 
-![Rendering the 3D Texture into Houdini](http://www.janwalter.com/Houdini/HDK/img/i3dsphere_in_Houdini2.png)
+![Rendering the 3D Texture into Houdini](http://www.janwalter.com/Houdini/HDK/img/i3dsphere_in_Houdini.png)
