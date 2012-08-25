@@ -35,3 +35,7 @@ Compile the source code to a **standalone application** (using the **-s** option
 Run the resulting executable:
 
 `./gengeovolume > volume.bgeo`
+
+Start **Houdini**, create a **Geometry** node, and make the standard **File SOP** load the **volume.bgeo** you just created:
+
+![Loading the 16x16x16 voxel field into Houdini](http://www.janwalter.com/Houdini/HDK/img/gengeovolume_in_Houdini.png)
