@@ -15,3 +15,7 @@ Start **Houdini**, create a **Geometry** node, and replace the standard **File S
 To actually see an icon on the **Star SOP** and get a help entry about the operator you have to copy three files into some locations in your home directory (the location differs for **OS X** and other operating systems - see official documentation). For my MacBook Pro (running OS X) I used the following commands:
 
 ![Install help and icons](http://www.janwalter.com/Houdini/HDK/img/SOP_Star_copy_files.png)
+
+After that you should get the following **help page** if you click on the **Click For Help** button of the new SOP.
+
+![Help page for the SOP_Star](http://www.janwalter.com/Houdini/HDK/img/SOP_Star_help.png)
