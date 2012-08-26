@@ -9,3 +9,6 @@ On **OS X** at least it's not obvious where the **Houdini installer** put the fi
 This should setup your environment so you can find e.g. **hcustom** and the Houdini environment variables (starting with **H**) should be there. For example the **Houdini Toolkit** is accessible by **$HT** and the first example could be found by typing the following into the **Houdini Terminal**:
 
 `cd $HT/samples/standalone`
+
+* [Standalone](https://github.com/wahn/Houdini_HDK_Examples/wiki/Standalone)
+* [SOP](https://github.com/wahn/Houdini_HDK_Examples/wiki/SOP)
