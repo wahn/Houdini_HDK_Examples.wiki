@@ -1,6 +1,6 @@
 To get started with the **Houdini HDK** I recommend reading the official documentation here:
 
-[http://www.sidefx.com/docs/hdk12.1](http://www.sidefx.com/docs/hdk12.1)
+[http://www.sidefx.com/docs/hdk12.1](http://www.sidefx.com/docs/hdk15.0)
 
 On **OS X** at least it's not obvious where the **Houdini installer** put the files you need to get started. One way of finding out about this is to open a **Houdini Terminal** like this:
 
